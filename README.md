@@ -48,3 +48,4 @@ The firewall allows incoming TCP traffic on:
 All other incoming traffic is denied.
 
 See `firewall/0-block_all_incoming_traffic_but` for the configuration commands.
+- `firewall/0-block_all_incoming_traffic_but`: ufw commands that block all incoming traffic except TCP ports 22, 80 and 443 on web-01.
