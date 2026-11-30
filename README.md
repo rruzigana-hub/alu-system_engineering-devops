@@ -33,3 +33,18 @@ See `web_server/README.md`: scripts that transfer files with scp and configure N
 ## Load balancer project
 
 See `load_balancer/README.md`: a custom Nginx header on web-01 and web-02, and HAProxy with roundrobin on lb-01.
+
+## Firewall project
+
+This project configures UFW on the web server.
+
+### Task 0: Block all incoming traffic but
+
+The firewall allows incoming TCP traffic on:
+- Port 22 (SSH)
+- Port 80 (HTTP)
+- Port 443 (HTTPS)
+
+All other incoming traffic is denied.
+
+See `firewall/0-block_all_incoming_traffic_but` for the configuration commands.
